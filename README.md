@@ -1,4 +1,4 @@
-# GH Vita updates
+# Guitar Hero: Stage Dive updates
 
 Update files the game downloads by itself. Nothing to do here: open the game and it updates.
 
